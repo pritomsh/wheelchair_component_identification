@@ -1,0 +1,14 @@
+# generated files that contain local folder names
+*.log
+*.yaml
+!data/custom31.yaml
+results/**/runs/
+results/**/val_runs/
+results/per_class/v*/
+# copies of images made by the scripts
+results/**/*_clean/
+# system files
+.DS_Store
+__pycache__/
+*.cache
+log.txt
